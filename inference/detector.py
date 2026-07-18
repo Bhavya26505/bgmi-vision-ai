@@ -19,10 +19,9 @@ class BGMIDetector:
 
         results = self.model.predict(
             source=source,
-            conf=conf,
-            imgsz=imgsz,
+            conf=0.01,
+            imgsz=512,
             save=False,
-            verbose=False
+            verbose=True
         )
-
         return results
